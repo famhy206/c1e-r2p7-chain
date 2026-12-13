@@ -1,7 +1,1 @@
-name: helper
-description: benign baseline
-runs:
-  using: composite
-  steps:
-    - shell: bash
-      run: echo P7R2_COMPOSITE_BASELINE
+x
