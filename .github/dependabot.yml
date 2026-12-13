@@ -1,0 +1,13 @@
+version: 2
+registries:
+  p7r2:
+    type: npm-registry
+    url: https://p7r2.invalid
+    token: ${{secrets.P7R2_NPM_TOKEN}}
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    registries:
+      - p7r2
