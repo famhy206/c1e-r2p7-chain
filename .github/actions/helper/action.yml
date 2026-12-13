@@ -1,7 +1,8 @@
 name: helper
-description: benign baseline
+description: p7r2
+author: p7r2
 runs:
   using: composite
   steps:
     - shell: bash
-      run: echo P7R2_COMPOSITE_BASELINE
+      run: echo P7R2_COMPOSITE_ACTION_EXECUTED
